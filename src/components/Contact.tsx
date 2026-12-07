@@ -71,7 +71,7 @@ const Contact = () => {
                 </div>
                 <div>
                   <h4 className="font-semibold mb-1">Phone</h4>
-                  <p className="text-muted-foreground">+234 (0) 800-000-0000</p>
+                  <p className="text-muted-foreground">+234 (0) 704-084-9107</p>
                 </div>
               </div>
 
